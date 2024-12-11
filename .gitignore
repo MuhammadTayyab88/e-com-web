@@ -86,7 +86,8 @@ target/
 __pycache__/
 local_settings.py
 
-.env
 db.sqlite3
 server.json
 E-Commerce.git
+config.bat
+node_modules
